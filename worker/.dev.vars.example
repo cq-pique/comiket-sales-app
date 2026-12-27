@@ -1,0 +1,4 @@
+# ローカル開発時のみ使用するシークレットサンプル
+# このファイルを .dev.vars にコピーし、実際の値を設定してください（.dev.vars は .gitignore 対象です）
+DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN"
+PROXY_AUTH_TOKEN="replace-with-a-long-random-secret-token"

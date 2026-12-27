@@ -1,0 +1,17 @@
+{
+  "name": "comiket-sales-pwa-monorepo",
+  "private": true,
+  "workspaces": [
+    "app",
+    "worker"
+  ],
+  "scripts": {
+    "dev:app": "npm --workspace=app run dev",
+    "dev:worker": "npm --workspace=worker run dev",
+    "build": "npm --workspace=app run build && npm --workspace=worker run build",
+    "build:app": "npm --workspace=app run build",
+    "build:worker": "npm --workspace=worker run build",
+    "typecheck": "npm --workspace=app run typecheck && npm --workspace=worker run typecheck",
+    "test": "npm --workspace=app run test && npm --workspace=worker run test"
+  }
+}

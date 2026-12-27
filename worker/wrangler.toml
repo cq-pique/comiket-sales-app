@@ -1,0 +1,12 @@
+name = "comiket-sales-discord-proxy"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+[vars]
+# 本番環境ではPWAをホストするオリジンを指定してください（例: "https://your-app.pages.dev"）
+# 複数オリジンを許可する場合はカンマ区切り（例: "https://your-app.pages.dev,http://localhost:5173"）
+ALLOWED_ORIGIN = "http://localhost:5173"
+
+# 以下の2つは必ず wrangler secret put で登録してください（wrangler.toml に直書きしないこと）:
+# - DISCORD_WEBHOOK_URL : Discord Webhook の完全なURL
+# - PROXY_AUTH_TOKEN    : クライアントと共有する認証トークン
